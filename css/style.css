@@ -452,3 +452,5 @@ main img{transition:opacity .8s ease}
 .ev-radio label{flex-direction:row!important;align-items:center;gap:10px!important;flex:1 1 0;height:52px;border:1px solid var(--line);border-radius:12px;padding:0 18px;font-weight:400!important;font-size:16px!important;cursor:pointer;background:#fff}
 .ev-radio label:has(input:checked){border-color:var(--deep);background:var(--mist)}
 .ev-form .ev-radio input[type=radio]{appearance:auto;-webkit-appearance:radio;width:18px;height:18px;padding:0;border:0;border-radius:50%;box-shadow:none;background:none;accent-color:var(--deep);margin:0;flex:none}
+/* LP Evento — texto do topo alinhado ao alto, visível ao abrir */
+@media (min-width:1101px){.ev-hero{align-items:start;min-height:0;padding-top:64px;overflow:clip}.ev-hero__body{padding-top:48px;position:sticky;top:96px}}
