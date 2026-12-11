@@ -21,6 +21,21 @@
     cidade.required = true;
   });
 
+  var prof = f.elements.profissao, outra = f.querySelector('.ev-outra'), outraIn = f.elements.profissao_outra;
+  prof.addEventListener('change', function () {
+    var o = prof.value === 'Outro';
+    outra.hidden = !o; outraIn.required = o; if (!o) outraIn.value = '';
+    if (o) outraIn.focus();
+  });
+  var gBox = f.querySelector('.ev-gestora'), gNome = f.elements.gestora_nome;
+  Array.prototype.forEach.call(f.elements.gestora, function (r) {
+    r.addEventListener('change', function () {
+      var sim = f.elements.gestora.value === 'Sim';
+      gBox.hidden = !sim; gNome.required = sim; if (!sim) gNome.value = '';
+      if (sim) gNome.focus();
+    });
+  });
+
   tel.addEventListener('input', function () {
     var n = tel.value.replace(/\D/g, '').slice(0, 11), o = '';
     if (n.length > 0) o = '(' + n.slice(0, 2);
@@ -36,11 +51,16 @@
     erro.hidden = true;
     if (f.elements.nome.value.trim().length < 3) return falha('Informe seu nome completo.');
     if (tel.value.replace(/\D/g, '').length < 10) return falha('Informe um WhatsApp válido com DDD.');
+    if (!prof.value) return falha('Selecione sua profissão.');
+    if (prof.value === 'Outro' && outraIn.value.trim().length < 3) return falha('Informe qual é a sua profissão.');
     var em = f.elements.email.value.trim();
     if (em && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) return falha('Confira o e-mail informado.');
     if (!uf.value) return falha('Selecione seu estado.');
     if (!cidade.value) return falha('Selecione sua cidade.');
-    if (!f.elements.aceite.checked) return falha('Para receber o convite, marque o aceite de comunicações.');
+    if (!f.elements.expositor.value) return falha('Informe se você possui móvel expositor em sua clínica.');
+    if (!f.elements.gestora.value) return falha('Informe se você possui gestora comercial Anna Pegova.');
+    if (f.elements.gestora.value === 'Sim' && gNome.value.trim().length < 3) return falha('Informe o nome da sua gestora comercial.');
+    if (!f.elements.aceite.checked) return falha('Para receber sua confirmação, marque o aceite de comunicações.');
     if (!window.EVENTO_ENDPOINT) return falha('Inscrições abrem em breve.');
 
     var dados = new URLSearchParams(new FormData(f));
@@ -53,7 +73,7 @@
         if (window.gtag) gtag('event', 'inscricao_evento_hof', { estado: uf.value, cidade: cidade.value || '' });
       })
       .catch(function () {
-        btn.disabled = false; btn.textContent = 'Quero meu convite';
+        btn.disabled = false; btn.textContent = 'Quero me habilitar';
         falha('Não foi possível enviar agora. Confira sua conexão e tente de novo.');
       });
   });

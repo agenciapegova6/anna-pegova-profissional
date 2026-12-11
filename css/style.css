@@ -443,3 +443,12 @@ main img{transition:opacity .8s ease}
 }
 .fr-row label{min-width:0}
 .fr-form input:not([type=checkbox]),.fr-form select{width:100%;min-width:0}
+
+/* LP Evento — novos campos */
+.ev-form fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+.ev-form legend{font-size:14px;font-weight:500;color:var(--ink);padding:0;margin-bottom:8px}
+.ev-radio{flex-direction:row!important;flex-wrap:wrap;column-gap:12px}
+.ev-radio legend{width:100%}
+.ev-radio label{flex-direction:row!important;align-items:center;gap:10px!important;flex:1 1 0;height:52px;border:1px solid var(--line);border-radius:12px;padding:0 18px;font-weight:400!important;font-size:16px!important;cursor:pointer;background:#fff}
+.ev-radio label:has(input:checked){border-color:var(--deep);background:var(--mist)}
+.ev-form .ev-radio input[type=radio]{appearance:auto;-webkit-appearance:radio;width:18px;height:18px;padding:0;border:0;border-radius:50%;box-shadow:none;background:none;accent-color:var(--deep);margin:0;flex:none}
