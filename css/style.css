@@ -465,4 +465,4 @@ main img{transition:opacity .8s ease}
 @media (max-width:700px){.prod-frame{padding:32px 24px}}
 .card-prod__list li.lead{padding-left:0}
 .card-prod__list li.lead::before{display:none}
-.prod-frame .card-prod h3,.prod-frame .card-prod__list{padding-right:24px}
+.prod-frame .card-prod__list{padding-right:24px}
