@@ -468,3 +468,4 @@ main img{transition:opacity .8s ease}
 .prod-frame .card-prod__list{padding-right:24px}
 .prod-frame .card-prod__list li.lead{text-align:center;hyphens:none;-webkit-hyphens:none;margin:0 -12px 0 12px}
 .prod-frame .nb{white-space:nowrap}
+.prod-frame .more{display:block;margin-top:8px;font-weight:500;color:var(--deep);text-decoration:underline;text-underline-offset:3px}
