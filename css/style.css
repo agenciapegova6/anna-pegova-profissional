@@ -457,5 +457,7 @@ main img{transition:opacity .8s ease}
 /* LP Evento — texto do topo alinhado ao alto, visível ao abrir */
 @media (min-width:1101px){.ev-hero{align-items:start;min-height:0;padding-top:64px;overflow:clip}.ev-hero__body{padding-top:48px;position:sticky;top:96px}}
 
-.card-prod__stat{margin-top:10px;font-size:14px;line-height:1.4;color:var(--ink,#333)}
-.card-prod__stat strong{display:block;font-family:var(--title);font-weight:600;font-size:30px;line-height:1.1;color:var(--deep)}
+.card-prod__list{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.card-prod__list li{position:relative;padding-left:16px;font-size:14px;line-height:1.4}
+.card-prod__list li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--deep)}
+.card-prod__list li strong{font-weight:600;color:var(--deep)}
