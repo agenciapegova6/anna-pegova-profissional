@@ -469,3 +469,9 @@ main img{transition:opacity .8s ease}
 .prod-frame .card-prod__list li.lead{text-align:center;hyphens:none;-webkit-hyphens:none;margin:0 -12px 0 12px}
 .prod-frame .nb{white-space:nowrap}
 .prod-frame .more{display:block;margin-top:8px;font-weight:500;color:var(--deep);text-decoration:underline;text-underline-offset:3px}
+.prod-frame .card-prod__list li.lead.left{text-align:left;margin:0}
+.card-prod__list li.plain{padding-left:0}
+.card-prod__list li.plain::before{display:none}
+.prod-frame .more{opacity:0;transform:translateY(-3px);transition:opacity .3s,transform .3s}
+.prod-frame .card-prod:hover .more{opacity:1;transform:none}
+@media (hover:none){.prod-frame .more{opacity:1;transform:none}}
