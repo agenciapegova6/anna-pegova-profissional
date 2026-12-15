@@ -367,6 +367,8 @@ main img{transition:opacity .8s ease}
 .btn--sm{padding:12px 24px;font-size:15px}
 .final__btns{display:flex;flex-direction:column;gap:12px;flex:none}
 .final__btns .btn{justify-content:center;padding-top:11px;padding-bottom:11px;line-height:1.25}
+.final__btns .btn:not(.btn--line){border:1.4px solid var(--deep);transition:background .3s,color .3s,border-color .3s,transform .4s cubic-bezier(.22,1,.36,1)}
+.final__btns .btn:not(.btn--line):hover{background:transparent;color:var(--deep);box-shadow:none}
 
 /* ===== LP Franquia ===== */
 .fr-hero{min-height:680px}
