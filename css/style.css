@@ -475,3 +475,7 @@ main img{transition:opacity .8s ease}
 .prod-frame .more{opacity:0;transform:translateY(-3px);transition:opacity .3s,transform .3s}
 .prod-frame .card-prod:hover .more{opacity:1;transform:none}
 @media (hover:none){.prod-frame .more{opacity:1;transform:none}}
+.prod-frame .card-prod__list li.lead.left{opacity:0;transform:translateY(-4px);transition:opacity .35s,transform .35s}
+.prod-frame .card-prod:hover .card-prod__list li.lead.left{opacity:1;transform:none}
+.prod-frame .card-prod__list li.lead.left .more{opacity:1;transform:none}
+@media (hover:none){.prod-frame .card-prod__list li.lead.left{opacity:1;transform:none}}
