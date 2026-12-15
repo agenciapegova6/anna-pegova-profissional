@@ -463,3 +463,5 @@ main img{transition:opacity .8s ease}
 .card-prod__list li strong{font-weight:600;color:var(--deep)}
 .prod-frame{padding:56px 64px;border-radius:28px;background:rgba(255,255,255,.5)}
 @media (max-width:700px){.prod-frame{padding:32px 24px}}
+.card-prod__list li.lead{padding-left:0}
+.card-prod__list li.lead::before{display:none}
