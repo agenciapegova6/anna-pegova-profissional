@@ -466,3 +466,5 @@ main img{transition:opacity .8s ease}
 .card-prod__list li.lead{padding-left:0}
 .card-prod__list li.lead::before{display:none}
 .prod-frame .card-prod__list{padding-right:24px}
+.prod-frame .card-prod__list li.lead{text-align:center;hyphens:none;-webkit-hyphens:none;margin:0 -12px 0 12px}
+.prod-frame .nb{white-space:nowrap}
