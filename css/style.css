@@ -52,7 +52,7 @@ a{color:inherit;text-decoration:none}
 .hero__body p{font-size:20px;color:var(--ink);margin-bottom:28px}
 .hero__chips{display:flex;gap:12px;margin-top:56px;flex-wrap:wrap}
 
-.selos{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;color:var(--deep);font-size:15px;margin-top:30px;padding:22px 16px;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.5);border-radius:22px}
+.selos{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;color:var(--deep);font-size:15px;font-weight:700;margin-top:30px;padding:22px 16px;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.5);border-radius:22px}
 
 /* grade de produtos */
 .grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
